@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1AF85A4AC2B540DAC478A97C /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = C73679AE518571905EEF4F71 /* Project.swift */; };
+		32BC99535CBAEF466446DD3D /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C5D9E4CDDC3A484471195A /* StatisticsView.swift */; };
+		34E159AA1F7AE9676413C8BA /* SleepWakeObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E2315ADB464EA0736BEB8B7 /* SleepWakeObserver.swift */; };
+		36FC939B3ABF75B921F8978B /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6D14D039ABA290C6CEA03A4 /* ExportView.swift */; };
+		4EBC464B13DD4EB09B59B7D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E9D797210866110AD0049C88 /* Assets.xcassets */; };
+		5E9898BAEAA48118ACAFECCE /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAE826C6C0BDCD47CE7AE867 /* SettingsManager.swift */; };
+		77C1E50F7F6E83B38C98774B /* HolidayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8786BD1972EB54410F89BD5 /* HolidayManager.swift */; };
+		85E55D2FB5F5C60F6810E85B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EBB6E252D312AC8466F6A5 /* SettingsView.swift */; };
+		8DB5C066A7029F18E17BECD8 /* WorkDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B0048B06A778424659117 /* WorkDay.swift */; };
+		94B2CB04FCE2883A60EB8196 /* VacationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D3ADE15A5A30CBCF5B9FB12 /* VacationView.swift */; };
+		ADABA52E1C01A2CA78349321 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2D95E67F22247E12ACBD88 /* NotificationManager.swift */; };
+		B054876FC6E15AA7A4842A7E /* WorkTimeTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0C4932F575637436EE447D /* WorkTimeTrackerApp.swift */; };
+		B2DFE0AD6578C5E7C8A59178 /* TimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD8ACE08E6C596C463D0621 /* TimeManager.swift */; };
+		C7689E44DA3826FC2179362F /* ExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D030FF6BE2A391622F5D1E /* ExportManager.swift */; };
+		CB220AEB8C8BDB60360CF866 /* MonthlyStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D3C4CEF9E30CEE595DA82EB /* MonthlyStats.swift */; };
+		CF66A446D2E561F9C43773B7 /* EditDayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5C7608AF56B61355CEFD88 /* EditDayView.swift */; };
+		F8303E8B91758B31F10298AD /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A246CAB19E1FF31B1FADD4DD /* StatusBarController.swift */; };
+		FF2FA707D404FFC1E944FEF9 /* WorkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3086D831DDB10D2981B42821 /* WorkSession.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0E0C4932F575637436EE447D /* WorkTimeTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkTimeTrackerApp.swift; sourceTree = "<group>"; };
+		2E8B0048B06A778424659117 /* WorkDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkDay.swift; sourceTree = "<group>"; };
+		3086D831DDB10D2981B42821 /* WorkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkSession.swift; sourceTree = "<group>"; };
+		3265389E8DEFD6BBFD9D26C4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4E2315ADB464EA0736BEB8B7 /* SleepWakeObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepWakeObserver.swift; sourceTree = "<group>"; };
+		5D3C4CEF9E30CEE595DA82EB /* MonthlyStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlyStats.swift; sourceTree = "<group>"; };
+		719447D35871FAB805DB3E3F /* WorkTimeTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WorkTimeTracker.entitlements; sourceTree = "<group>"; };
+		779D578311916B63DCD49A54 /* WorkTimeTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorkTimeTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D3ADE15A5A30CBCF5B9FB12 /* VacationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VacationView.swift; sourceTree = "<group>"; };
+		A246CAB19E1FF31B1FADD4DD /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		ADD8ACE08E6C596C463D0621 /* TimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeManager.swift; sourceTree = "<group>"; };
+		B6D14D039ABA290C6CEA03A4 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		B8786BD1972EB54410F89BD5 /* HolidayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HolidayManager.swift; sourceTree = "<group>"; };
+		C3D030FF6BE2A391622F5D1E /* ExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportManager.swift; sourceTree = "<group>"; };
+		C73679AE518571905EEF4F71 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		CE2D95E67F22247E12ACBD88 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		D9EBB6E252D312AC8466F6A5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E7C5D9E4CDDC3A484471195A /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		E9D797210866110AD0049C88 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FAE826C6C0BDCD47CE7AE867 /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		FF5C7608AF56B61355CEFD88 /* EditDayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDayView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		22913A7A9BFD102E1DB9BE24 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5D3C4CEF9E30CEE595DA82EB /* MonthlyStats.swift */,
+				C73679AE518571905EEF4F71 /* Project.swift */,
+				2E8B0048B06A778424659117 /* WorkDay.swift */,
+				3086D831DDB10D2981B42821 /* WorkSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		56BF8E583D241177DF5DA440 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				779D578311916B63DCD49A54 /* WorkTimeTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA73E0181A45DF96B42E70D9 /* WorkTimeTracker */ = {
+			isa = PBXGroup;
+			children = (
+				E9D797210866110AD0049C88 /* Assets.xcassets */,
+				FF5C7608AF56B61355CEFD88 /* EditDayView.swift */,
+				C3D030FF6BE2A391622F5D1E /* ExportManager.swift */,
+				B6D14D039ABA290C6CEA03A4 /* ExportView.swift */,
+				B8786BD1972EB54410F89BD5 /* HolidayManager.swift */,
+				3265389E8DEFD6BBFD9D26C4 /* Info.plist */,
+				CE2D95E67F22247E12ACBD88 /* NotificationManager.swift */,
+				FAE826C6C0BDCD47CE7AE867 /* SettingsManager.swift */,
+				D9EBB6E252D312AC8466F6A5 /* SettingsView.swift */,
+				4E2315ADB464EA0736BEB8B7 /* SleepWakeObserver.swift */,
+				E7C5D9E4CDDC3A484471195A /* StatisticsView.swift */,
+				A246CAB19E1FF31B1FADD4DD /* StatusBarController.swift */,
+				ADD8ACE08E6C596C463D0621 /* TimeManager.swift */,
+				8D3ADE15A5A30CBCF5B9FB12 /* VacationView.swift */,
+				719447D35871FAB805DB3E3F /* WorkTimeTracker.entitlements */,
+				0E0C4932F575637436EE447D /* WorkTimeTrackerApp.swift */,
+				22913A7A9BFD102E1DB9BE24 /* Models */,
+			);
+			path = WorkTimeTracker;
+			sourceTree = "<group>";
+		};
+		BE74C9E5CECAF5E5E0352AF7 = {
+			isa = PBXGroup;
+			children = (
+				AA73E0181A45DF96B42E70D9 /* WorkTimeTracker */,
+				56BF8E583D241177DF5DA440 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F376AF9CC4CE92476CB66A65 /* WorkTimeTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1793567C36160015D81FC6DA /* Build configuration list for PBXNativeTarget "WorkTimeTracker" */;
+			buildPhases = (
+				FA730D05D189973AE696E9D5 /* Sources */,
+				04FF31B278FED8B8504C1245 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WorkTimeTracker;
+			packageProductDependencies = (
+			);
+			productName = WorkTimeTracker;
+			productReference = 779D578311916B63DCD49A54 /* WorkTimeTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DAA3C4EF205DC7E929C02611 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F376AF9CC4CE92476CB66A65 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B6F444395885996A1B5C2CFF /* Build configuration list for PBXProject "WorkTimeTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BE74C9E5CECAF5E5E0352AF7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F376AF9CC4CE92476CB66A65 /* WorkTimeTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04FF31B278FED8B8504C1245 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EBC464B13DD4EB09B59B7D6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA730D05D189973AE696E9D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF66A446D2E561F9C43773B7 /* EditDayView.swift in Sources */,
+				C7689E44DA3826FC2179362F /* ExportManager.swift in Sources */,
+				36FC939B3ABF75B921F8978B /* ExportView.swift in Sources */,
+				77C1E50F7F6E83B38C98774B /* HolidayManager.swift in Sources */,
+				CB220AEB8C8BDB60360CF866 /* MonthlyStats.swift in Sources */,
+				ADABA52E1C01A2CA78349321 /* NotificationManager.swift in Sources */,
+				1AF85A4AC2B540DAC478A97C /* Project.swift in Sources */,
+				5E9898BAEAA48118ACAFECCE /* SettingsManager.swift in Sources */,
+				85E55D2FB5F5C60F6810E85B /* SettingsView.swift in Sources */,
+				34E159AA1F7AE9676413C8BA /* SleepWakeObserver.swift in Sources */,
+				32BC99535CBAEF466446DD3D /* StatisticsView.swift in Sources */,
+				F8303E8B91758B31F10298AD /* StatusBarController.swift in Sources */,
+				B2DFE0AD6578C5E7C8A59178 /* TimeManager.swift in Sources */,
+				94B2CB04FCE2883A60EB8196 /* VacationView.swift in Sources */,
+				8DB5C066A7029F18E17BECD8 /* WorkDay.swift in Sources */,
+				FF2FA707D404FFC1E944FEF9 /* WorkSession.swift in Sources */,
+				B054876FC6E15AA7A4842A7E /* WorkTimeTrackerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3AD43CA46D3C316120F31CCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkTimeTracker/WorkTimeTracker.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = WorkTimeTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxicleverpv.WorkTimeTracker;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		427E65D9DFEB40E2D9CE26E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B28FCD6F581C86FB31EE2374 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		FD888ECF1E6BA6DEF08E1293 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkTimeTracker/WorkTimeTracker.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = WorkTimeTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxicleverpv.WorkTimeTracker;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1793567C36160015D81FC6DA /* Build configuration list for PBXNativeTarget "WorkTimeTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD43CA46D3C316120F31CCD /* Debug */,
+				FD888ECF1E6BA6DEF08E1293 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6F444395885996A1B5C2CFF /* Build configuration list for PBXProject "WorkTimeTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				427E65D9DFEB40E2D9CE26E0 /* Debug */,
+				B28FCD6F581C86FB31EE2374 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DAA3C4EF205DC7E929C02611 /* Project object */;
+}
